@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# 
+smolLM2_135m_ppo_model
+smolLM2_135m_sft_checkpoint
+smolLM2_135m_sft_model
